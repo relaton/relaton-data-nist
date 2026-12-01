@@ -1,33 +1,33 @@
 ---
-id: NISTSP1299por
+id: NISTSP1271ukr
 schema_version: v1.5.6
 type: standard
 title:
 - language: en
   script: Latn
-  content: NIST Cybersecurity Framework 2.0
+  content: Getting started with the NIST cybersecuity framework
   type: title-main
 - language: en
   script: Latn
-  content: resource & overview guide (Portuguese translation)
+  content: a quick start guide (Ukranian translation)
   type: title-part
 - language: en
   script: Latn
-  content: NIST Cybersecurity Framework 2.0 - resource & overview guide (Portuguese
-    translation)
+  content: Getting started with the NIST cybersecuity framework - a quick start guide
+    (Ukranian translation)
   type: main
 source:
 - type: doi
-  content: https://doi.org/10.6028/NIST.SP.1299.por
+  content: https://doi.org/10.6028/NIST.SP.1271.ukr
 docidentifier:
-- content: NIST SP 1299-p(or)
+- content: NIST SP 1271(ukr)
   type: NIST
   primary: true
-- content: NIST.SP.1299.por
+- content: NIST.SP.1271.ukr
   type: DOI
 date:
 - type: issued
-  at: '2024'
+  at: '2023'
 contributor:
 - role:
   - type: author
@@ -35,30 +35,7 @@ contributor:
     name:
       completename:
         language: en
-        content: Rigopoulos, Kristina.
-    identifier:
-    - type: uri
-      content: "(orcid)0000-0001-5223-8801"
-- role:
-  - type: author
-  person:
-    name:
-      completename:
-        language: en
-        content: Quinn, Stephen.
-    identifier:
-    - type: uri
-      content: "(orcid)0000-0003-1436-684X"
-- role:
-  - type: author
-  person:
-    name:
-      completename:
-        language: en
-        content: Pascoe, Cherilyn.
-    identifier:
-    - type: uri
-      content: "(orcid)0009-0009-6216-4864"
+        content: Mahn, Amy.
 - role:
   - type: author
   person:
@@ -75,7 +52,10 @@ contributor:
     name:
       completename:
         language: en
-        content: Mahn, Amy.
+        content: Quinn, Stephen.
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0003-1436-684X"
 - role:
   - type: author
   person:
@@ -83,30 +63,32 @@ contributor:
       completename:
         language: en
         content: Topper, Daniel.
-    identifier:
-    - type: uri
-      content: "(orcid)0000-0003-2612-7547"
 - role:
   - type: publisher
   organization:
     name:
     - content: National Institute of Standards and Technology (U.S.)
-    - content: Computer Science Division.
+    - content: Information Technology Laboratory.
+abstract:
+- language: en
+  script: Latn
+  content: Document translated courtesy of Danylo Mialkovskyi, Oleksandr Bakalynskyi,
+    Illia Vysotskyi, Maryna Vosmeryk, Anastasiia Korostelkina, Illia Zuzin and Viktoria
+    Shmalenuk. Reviewed by Diplomatic Language Services. Official U.S. Government
+    translation. The official English language version of this publication is available
+    free of charge from NIST at https://doi.org/10.6028/NIST.SP.1271.
 relation:
 - type: editionOf
   bibitem:
     formattedref:
-      content: NIST SP 1299
+      content: NIST SP 1271
     docidentifier:
-    - content: NIST SP 1299
+    - content: NIST SP 1271
       type: NIST
 series:
 - title:
-  - content: NIST special publication
-  number: 1299 por
-- title:
   - content: NIST special publication; NIST special pub; NIST SP
-  number: 1299 por
+  number: 1271ukr
 place:
 - city: Gaithersburg
   region:

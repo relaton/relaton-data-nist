@@ -1,24 +1,24 @@
 ---
-id: NISTIR8259Bspa
+id: NISTIR8259Bpor
 schema_version: v1.5.6
 type: standard
 title:
 - language: en
   script: Latn
-  content: Base de referencia de las capacidades de apoyo no técnicas del IoT
+  content: Base Principal da Capacidade de SuporteNão Técnico da Internet das Coisas
   type: main
 source:
 - type: doi
-  content: https://doi.org/10.6028/NIST.IR.8259B.spa
+  content: https://doi.org/10.6028/NIST.IR.8259B.por
 docidentifier:
-- content: NIST IR 8259B-s(pa)
+- content: NIST IR 8259B(por)
   type: NIST
   primary: true
-- content: NIST.IR.8259B.spa
+- content: NIST.IR.8259B.por
   type: DOI
 date:
 - type: issued
-  at: '2024'
+  at: '2021'
 contributor:
 - role:
   - type: author
@@ -27,6 +27,9 @@ contributor:
       completename:
         language: en
         content: Fagan, Michael.
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-1861-2609"
 - role:
   - type: author
   person:
@@ -103,10 +106,10 @@ relation:
 series:
 - title:
   - content: NISTIR
-  number: 8259B.spa
+  number: 8259B.por
 - title:
   - content: NISTIR; NIST IR; NIST interagency report; NIST internal report
-  number: 8259B.spa
+  number: 8259B.por
 place:
 - city: Gaithersburg
   region:

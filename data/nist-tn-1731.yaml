@@ -1,5 +1,5 @@
 ---
-id: NISTTN1731httpspurlfdlpgovGPOgpo102019
+id: NISTTN1731
 schema_version: v1.5.6
 type: standard
 title:
@@ -10,12 +10,14 @@ title:
   type: main
 source:
 - type: doi
-  content: https://doi.org/10.6028/NIST.TN.1731;https://purl.fdlp.gov/GPO/gpo102019
+  content: https://doi.org/10.6028/NIST.TN.1731
+- type: src
+  content: https://purl.fdlp.gov/GPO/gpo102019
 docidentifier:
-- content: NIST TN 1731;https://purl fdlp gov/GPO/gpo102019
+- content: NIST TN 1731
   type: NIST
   primary: true
-- content: NIST.TN.1731;https://purl.fdlp.gov/GPO/gpo102019
+- content: NIST.TN.1731
   type: DOI
 date:
 - type: issued

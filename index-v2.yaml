@@ -11285,6 +11285,15 @@
     number: '1271'
     publisher: NIST
     series: SP
+    translation_component:
+      code: ukr
+    translation: "(ukr)"
+  :file: data/nist-sp-1271-ukr.yaml
+- :id:
+    _type: pubid:nist:special-publication
+    number: '1271'
+    publisher: NIST
+    series: SP
   :file: data/nist-sp-1271.yaml
 - :id:
     _type: pubid:nist:special-publication
@@ -11914,6 +11923,33 @@
     number: '1299'
     publisher: NIST
     series: SP
+    translation_component:
+      code: spa
+    translation: "(spa)"
+  :file: data/nist-sp-1299-spa.yaml
+- :id:
+    _type: pubid:nist:special-publication
+    number: '1299'
+    publisher: NIST
+    series: SP
+    translation_component:
+      code: por
+    translation: "(por)"
+  :file: data/nist-sp-1299-por.yaml
+- :id:
+    _type: pubid:nist:special-publication
+    number: '1299'
+    publisher: NIST
+    series: SP
+    translation_component:
+      code: fre
+    translation: "(fre)"
+  :file: data/nist-sp-1299-fre.yaml
+- :id:
+    _type: pubid:nist:special-publication
+    number: '1299'
+    publisher: NIST
+    series: SP
   :file: data/nist-sp-1299.yaml
 - :id:
     _type: pubid:nist:technical-note
@@ -11921,16 +11957,6 @@
     publisher: NIST
     series: TN
   :file: data/nist-tn-1299.yaml
-- :id:
-    _type: pubid:nist:special-publication
-    number: 1299-f
-    edition:
-      type: r
-      id: e
-      original_prefix: r
-    publisher: NIST
-    series: SP
-  :file: data/nist-sp-1299-fre.yaml
 - :id:
     _type: pubid:nist:identifier
     number: '13'
@@ -12694,6 +12720,33 @@
     number: '1300'
     publisher: NIST
     series: SP
+    translation_component:
+      code: spa
+    translation: "(spa)"
+  :file: data/nist-sp-1300-spa.yaml
+- :id:
+    _type: pubid:nist:special-publication
+    number: '1300'
+    publisher: NIST
+    series: SP
+    translation_component:
+      code: fre
+    translation: "(fre)"
+  :file: data/nist-sp-1300-fre.yaml
+- :id:
+    _type: pubid:nist:special-publication
+    number: '1300'
+    publisher: NIST
+    series: SP
+    translation_component:
+      code: por
+    translation: "(por)"
+  :file: data/nist-sp-1300-por.yaml
+- :id:
+    _type: pubid:nist:special-publication
+    number: '1300'
+    publisher: NIST
+    series: SP
   :file: data/nist-sp-1300.yaml
 - :id:
     _type: pubid:nist:technical-note
@@ -12703,14 +12756,22 @@
   :file: data/nbs-tn-1300.yaml
 - :id:
     _type: pubid:nist:special-publication
-    number: 1300-f
-    edition:
-      type: r
-      id: e
-      original_prefix: r
+    number: '1301'
     publisher: NIST
     series: SP
-  :file: data/nist-sp-1300-fre.yaml
+    translation_component:
+      code: fre
+    translation: "(fre)"
+  :file: data/nist-sp-1301-fre.yaml
+- :id:
+    _type: pubid:nist:special-publication
+    number: '1301'
+    publisher: NIST
+    series: SP
+    translation_component:
+      code: por
+    translation: "(por)"
+  :file: data/nist-sp-1301-por.yaml
 - :id:
     _type: pubid:nist:special-publication
     number: '1301'
@@ -12718,21 +12779,20 @@
     series: SP
   :file: data/nist-sp-1301.yaml
 - :id:
+    _type: pubid:nist:special-publication
+    number: '1301'
+    publisher: NIST
+    series: SP
+    translation_component:
+      code: spa
+    translation: "(spa)"
+  :file: data/nist-sp-1301-spa.yaml
+- :id:
     _type: pubid:nist:technical-note
     number: '1301'
     publisher: NBS
     series: TN
   :file: data/nbs-tn-1301.yaml
-- :id:
-    _type: pubid:nist:special-publication
-    number: 1301-f
-    edition:
-      type: r
-      id: e
-      original_prefix: r
-    publisher: NIST
-    series: SP
-  :file: data/nist-sp-1301-fre.yaml
 - :id:
     _type: pubid:nist:special-publication
     number: '1302'
@@ -20737,6 +20797,12 @@
     publisher: NBS
     series: CS
   :file: data/nbs-cs-173-50.yaml
+- :id:
+    _type: pubid:nist:technical-note
+    number: '1731'
+    publisher: NIST
+    series: TN
+  :file: data/nist-tn-1731.yaml
 - :id:
     _type: pubid:nist:circular
     number: '174'
@@ -100443,6 +100509,16 @@
 - :id:
     _type: pubid:nist:special-publication
     number: 800-171
+    edition:
+      type: r
+      id: '3'
+    publisher: NIST
+    series: SP
+    subseries: '800'
+  :file: data/nist-sp-800-171r3.yaml
+- :id:
+    _type: pubid:nist:special-publication
+    number: 800-171
     part:
       value: A
     edition:
@@ -110253,6 +110329,24 @@
     number: 8259B
     publisher: NIST
     series: IR
+    translation_component:
+      code: spa
+    translation: "(spa)"
+  :file: data/nistir-8259b-spa.yaml
+- :id:
+    _type: pubid:nist:interagency-report
+    number: 8259B
+    publisher: NIST
+    series: IR
+    translation_component:
+      code: por
+    translation: "(por)"
+  :file: data/nistir-8259b-por.yaml
+- :id:
+    _type: pubid:nist:interagency-report
+    number: 8259B
+    publisher: NIST
+    series: IR
   :file: data/nistir-8259b.yaml
 - :id:
     _type: pubid:nist:letter-circular
@@ -112909,6 +113003,24 @@
   :file: data/nistir-8374r1.yaml
 - :id:
     _type: pubid:nist:interagency-report
+    number: '8374'
+    publisher: NIST
+    series: IR
+    translation_component:
+      code: spa
+    translation: "(spa)"
+  :file: data/nistir-8374-spa.yaml
+- :id:
+    _type: pubid:nist:interagency-report
+    number: '8374'
+    publisher: NIST
+    series: IR
+    translation_component:
+      code: por
+    translation: "(por)"
+  :file: data/nistir-8374-por.yaml
+- :id:
+    _type: pubid:nist:interagency-report
     number: '8375'
     publisher: NIST
     series: IR
@@ -114780,6 +114892,24 @@
     publisher: NIST
     series: IR
   :file: data/nistir-8424.yaml
+- :id:
+    _type: pubid:nist:interagency-report
+    number: '8425'
+    publisher: NIST
+    series: IR
+    translation_component:
+      code: por
+    translation: "(por)"
+  :file: data/nistir-8425-por.yaml
+- :id:
+    _type: pubid:nist:interagency-report
+    number: '8425'
+    publisher: NIST
+    series: IR
+    translation_component:
+      code: spa
+    translation: "(spa)"
+  :file: data/nistir-8425-spa.yaml
 - :id:
     _type: pubid:nist:interagency-report
     number: '8425'

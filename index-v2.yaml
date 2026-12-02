@@ -898,6 +898,12 @@
     volume: '2'
   :file: data/nist-ncstar-1-2v2.yaml
 - :id:
+    _type: pubid:nist:identifier
+    number: 1-2
+    publisher: NIST
+    series: NWIRP GCR
+  :file: data/nist-nwirp-gcr-1-2.yaml
+- :id:
     _type: pubid:nist:federal-information-processing-standards
     number: 1-2
     edition:
@@ -958,6 +964,12 @@
     publisher: NIST
     series: NCSTAR
   :file: data/nist-ncstar-1-3.yaml
+- :id:
+    _type: pubid:nist:identifier
+    number: 1-3
+    publisher: NIST
+    series: NWIRP GCR
+  :file: data/nist-nwirp-gcr-1-3.yaml
 - :id:
     _type: pubid:nist:commercial-standard
     number: 1-32
@@ -130848,6 +130860,12 @@
     publisher: NBS
     series: RPT
   :file: data/nbs-rpt-oct-dec1950.yaml
+- :id:
+    _type: pubid:nist:report
+    number: SA150
+    publisher: NBS
+    series: RPT
+  :file: data/nbs-rpt-sa150.yaml
 - :id:
     _type: pubid:nist:report
     number: div9

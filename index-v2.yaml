@@ -101226,6 +101226,16 @@
     number: 800-188
     publisher: NIST
     stage:
+      id: '3'
+      type: pd
+    series: SP
+    subseries: '800'
+  :file: data/nist-sp-800-188-3pd.yaml
+- :id:
+    _type: pubid:nist:special-publication
+    number: 800-188
+    publisher: NIST
+    stage:
       id: '2'
       type: pd
     series: SP
@@ -101241,16 +101251,6 @@
     series: SP
     subseries: '800'
   :file: data/nist-sp-800-188-ipd.yaml
-- :id:
-    _type: pubid:nist:special-publication
-    number: 800-188
-    publisher: NIST
-    stage:
-      id: '3'
-      type: pd
-    series: SP
-    subseries: '800'
-  :file: data/nist-sp-800-188-3pd.yaml
 - :id:
     _type: pubid:nist:special-publication
     number: 800-189

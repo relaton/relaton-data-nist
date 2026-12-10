@@ -1,0 +1,142 @@
+---
+id: NISTSP80038Ar1ipd
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Recommendation for Block Cipher Modes of Operation - Methods and Techniques
+source:
+- type: src
+  content: https://csrc.nist.gov/pubs/sp/800/38/a/r1/ipd
+- type: doi
+  content: https://doi.org/10.6028/NIST.SP.800-38Ar1.ipd
+docidentifier:
+- content: NIST SP 800-38Ar1 ipd
+  type: NIST
+  primary: true
+- content: NIST.SP.800-38Ar1.ipd
+  type: DOI
+date:
+- type: published
+  at: '2026-12-09'
+- type: issued
+  at: '2026-12-09'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Morris
+      surname:
+        language: en
+        script: Latn
+        content: Dworkin
+      completename:
+        language: en
+        script: Latn
+        content: Morris J. Dworkin
+    affiliation:
+    - organization:
+        name:
+        - content: National Institute of Standards and Technology
+        abbreviation:
+          content: NIST
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Nicky
+      surname:
+        language: en
+        script: Latn
+        content: Mouha
+      completename:
+        language: en
+        script: Latn
+        content: Nicky Mouha
+    affiliation:
+    - organization:
+        name:
+        - content: FWI
+- role:
+  - type: author
+  person:
+    name:
+      forename:
+      - language: en
+        script: Latn
+        content: Michael
+      surname:
+        language: en
+        script: Latn
+        content: Davidson
+      completename:
+        language: en
+        script: Latn
+        content: Michael S. Davidson
+    affiliation:
+    - organization:
+        name:
+        - content: National Institute of Standards and Technology
+        abbreviation:
+          content: NIST
+edition:
+  content: Revision 1
+language:
+- en
+script:
+- Latn
+status:
+  stage:
+    content: draft-public
+  substage:
+    content: active
+  iteration: '1'
+copyright:
+- from: '2026'
+  owner:
+  - organization:
+      uri:
+      - content: www.nist.gov
+      name:
+      - content: National Institute of Standards and Technology
+      abbreviation:
+        content: NIST
+place:
+- city: Gaithersburg
+  region:
+  - iso: MD
+keyword:
+- vocab:
+  - content: block cipher
+- vocab:
+  - content: CBC
+- vocab:
+  - content: CFB
+- vocab:
+  - content: confidentiality
+- vocab:
+  - content: CTR
+- vocab:
+  - content: encryption
+- vocab:
+  - content: information security
+- vocab:
+  - content: mode of operation
+- vocab:
+  - content: OFB
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: nist
+  commentperiod:
+    from: '2026-12-09'
+    to: '2027-01-29'

@@ -1,0 +1,85 @@
+---
+id: NISTIR8587
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: 'Protecting tokens and assertions from forgery, theft, and misuse: implementation
+    recommendations for agencies and cloud service providers'
+  type: main
+source:
+- type: doi
+  content: https://doi.org/10.6028/NIST.IR.8587
+docidentifier:
+- content: NIST IR 8587
+  type: NIST
+  primary: true
+- content: NIST.IR.8587
+  type: DOI
+date:
+- type: issued
+  at: '2026'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Galluzzo, Ryan
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0003-0304-4239"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Regenscheid, Andrew
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-3930-527X"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Nelson, Stephanie
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: National Institute of Standards and Technology (U.S.)
+    - content: Information Technology Laboratory.
+abstract:
+- language: en
+  script: Latn
+  content: This report provides implementation guidance to help federal agencies and
+    cloud service providers (CSPs) protect tokens and assertions from forgery, theft,
+    and misuse. Building on updates to NIST SP 800-53 (Release 5.1.1), it outlines
+    principles for CSPs and consuming agencies, details architectural considerations
+    for identity providers and authorization servers, and recommends enhancements
+    to key management, token verification, and life cycle controls. The report addresses
+    threats demonstrated in recent high-profile attacks, emphasizes the importance
+    of secure by design practices, configurability, interoperability, and continuous
+    monitoring, and provides specific technical recommendations to safeguard single
+    sign-on, federation, and application programming interface (API) access scenarios.
+series:
+- title:
+  - content: NISTIR
+  number: '8587'
+- title:
+  - content: NISTIR
+  number: '8587'
+place:
+- city: Gaithersburg
+  region:
+  - iso: MD
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: nist

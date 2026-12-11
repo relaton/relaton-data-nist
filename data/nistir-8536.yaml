@@ -1,0 +1,143 @@
+---
+id: NISTIR8536
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Supply chain traceability principle
+  type: title-main
+- language: en
+  script: Latn
+  content: a manufacturing meta-framework
+  type: title-part
+- language: en
+  script: Latn
+  content: Supply chain traceability principle - a manufacturing meta-framework
+  type: main
+source:
+- type: doi
+  content: https://doi.org/10.6028/NIST.IR.8536
+docidentifier:
+- content: NIST IR 8536
+  type: NIST
+  primary: true
+- content: NIST.IR.8536
+  type: DOI
+date:
+- type: issued
+  at: '2026'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Pease, Michael
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-6489-2621"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Wallace, Evan
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0001-9368-5616"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Reed, Harvey
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-4589-2677"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Martin, Robert
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-7373-2275"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Martin, Vivian
+    identifier:
+    - type: uri
+      content: "(orcid)0009-0000-8698-4730"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Granata, Steve
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: National Institute of Standards and Technology (U.S.)
+    - content: Information Technology Laboratory.
+abstract:
+- language: en
+  script: Latn
+  content: Manufacturing supply chains are vital to national security and economic
+    resilience. As these networks become increasingly complex, tracing products back
+    to their origins becomes more difficult and exposes acquirers to greater risks
+    from logistical disruptions, fraud, and counterfeit materials. To address the
+    critical need for verifiable supply chain traceability data, a Manufacturing Supply
+    Chain Traceability Meta-Framework is introduced in this report. The Meta-Framework
+    is presented as a practical, conceptual approach for organizing, linking, and
+    querying traceability data across diverse manufacturing supply chain ecosystems.
+    Released alongside an open-source Python reference implementation, the Meta-Framework
+    presents practical technical considerations for organizing, linking, and querying
+    traceability data across disparate manufacturing ecosystems. By leveraging common
+    structural data patterns, such as encapsulation, linking, and interoperable interfaces,
+    the Meta-Framework is designed to illustrate how to build a continuous, temporally
+    ordered provenance chain spanning industry sectors and geographic locations. The
+    Meta-Framework is an extension of previous NIST research (NIST IR 8419) and reflects
+    input from industry, standards organizations, and academic collaborations. Templates
+    and tailoring are used to preserve flexibility, facilitating the alignment of
+    payload pedigree data with specific industry standards and manufacturing needs.
+    By abstracting internal operations data into standardized, shareable supply chain
+    event data and using cryptographically verifiable links, the framework is used
+    to establish a secure timeline of events that reflects product provenance without
+    requiring a centralized repository. Additionally, a set of supply chain traceability
+    principles is presented to guide broader, risk-informed, and interoperable approaches
+    to traceability. This structured approach helps stakeholders independently verify
+    product history. It emphasizes the principle of selective disclosure, allowing
+    organizations to share necessary supply chain traceability data while protecting
+    sensitive intellectual property. Ultimately, the foundational principles and conceptual
+    mechanisms required to support verifiable traceability are presented within this
+    report, demonstrating how stakeholders can enhance visibility and support supply
+    chain risk management while preserving flexibility and protecting proprietary
+    information.
+series:
+- title:
+  - content: NISTIR
+  number: '8536'
+- title:
+  - content: NISTIR
+  number: '8536'
+place:
+- city: Gaithersburg
+  region:
+  - iso: MD
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: nist

@@ -1,0 +1,66 @@
+---
+id: NISTIR8616
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: ANSI/NIST-ITL 1-2025 machine-readable specification technical framework
+    and implementation
+  type: main
+source:
+- type: doi
+  content: https://doi.org/10.6028/NIST.IR.8616
+docidentifier:
+- content: NIST IR 8616
+  type: NIST
+  primary: true
+- content: NIST.IR.8616
+  type: DOI
+date:
+- type: issued
+  at: '2026'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Yaga, Dylan
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0003-4058-3645"
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: National Institute of Standards and Technology (U.S.)
+    - content: Information Technology Laboratory.
+abstract:
+- language: en
+  script: Latn
+  content: This report presents the ANSI/NIST-ITL 1-2025 requirements for exchanging
+    biometric and forensic data using a machine-readable specification (MRS) that
+    allows software tools to process the requirements directly. NIST developed a modular
+    JSON architecture and an automated build process to manage, validate, and transform
+    the MRS data using a proof-of-concept HTML specification directly from the JSON
+    source. It demonstrates how the MRS can augment the base standard for developers,
+    testers, and auditors to lower adoption barriers, reduce interpretation gaps,
+    and provide a maintained digital companion to the ANSI/NIST-ITL 1-2025 specification.
+series:
+- title:
+  - content: NISTIR
+  number: '8616'
+- title:
+  - content: NISTIR
+  number: '8616'
+place:
+- city: Gaithersburg
+  region:
+  - iso: MD
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: nist

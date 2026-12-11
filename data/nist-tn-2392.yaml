@@ -1,0 +1,113 @@
+---
+id: NISTTN2392
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Citizens broadband research service (CBRS) sharing ecosystem assessment
+    (SEA) modeling methodology report
+  type: main
+source:
+- type: doi
+  content: https://doi.org/10.6028/NIST.TN.2392
+docidentifier:
+- content: NIST TN 2392
+  type: NIST
+  primary: true
+- content: NIST.TN.2392
+  type: DOI
+date:
+- type: issued
+  at: '2026'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Nguyen, Thao
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0001-6232-2214"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: McGillivray, Duncan A.
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0001-5117-7621"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Schumann, Todd R..
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0003-0711-5700"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Sanders, Aric W
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-2305-543X"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Hartley, Keith A
+    identifier:
+    - type: uri
+      content: "(orcid)0009-0004-0939-1893"
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: National Institute of Standards and Technology (U.S.)
+    - content: Institute for Telecommunication Sciences, National Telecommunications
+        and Information Administration.
+abstract:
+- language: en
+  script: Latn
+  content: 'The purpose of the NASCTNCBRSSEA program is to provide data-driven insight
+    into the CBRS sharing ecosystem’s effectiveness between commercial and DoD incumbent
+    systems, and to track changes in the spectrum environment over time. CBRS is the
+    “first of a kind” nationwide shared spectrum ecosystem in the 3550-3700 MHz band.
+    To support this program, NASCTN developed modeling and simulation techniques that
+    are built upon the foundational CBRS governing models. This approach informed
+    the selection of sensor sites and correlated modeled and measured data at operationally
+    relevant sites near Norfolk, VA and San Diego, CA. This modeling methodology report
+    provides: 1. Introduction: A brief description of the NASCTNCBRSSEA program, modeling
+    methodology and scope. 2. Modeling Approach: A description of data, algorithms,
+    and code used for modeling. 3. Modeling Informed Sensor Location Selection: A
+    description of tools and strategies used to inform sensor location selection.
+    4. Modeled and Collected Sensor Data Comparison: An in-depth analysis comparing
+    modeled with collected sensor data. 5. DPA Neighborhood Distance Recalculation:
+    A study on the impacts of data and models used for Dynamic Protection Area (DPA)
+    neighborhood distance calculation. 6. Conclusion: A summary of the modeling approach,
+    data, models, and findings presented in the report.'
+series:
+- title:
+  - content: NIST technical note
+  number: '2392'
+place:
+- city: Gaithersburg
+  region:
+  - iso: MD
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: nist

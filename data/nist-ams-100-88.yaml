@@ -1,0 +1,77 @@
+---
+id: NISTAMS10088
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Using large language models in the request for information process
+  type: title-main
+- language: en
+  script: Latn
+  content: large language model lessons and workflows from the national strategic
+    plan for advanced manufacturing request for information
+  type: title-part
+- language: en
+  script: Latn
+  content: Using large language models in the request for information process - large
+    language model lessons and workflows from the national strategic plan for advanced
+    manufacturing request for information
+  type: main
+source:
+- type: doi
+  content: https://doi.org/10.6028/NIST.AMS.100-88
+docidentifier:
+- content: NIST AMS 100-88
+  type: NIST
+  primary: true
+- content: NIST.AMS.100-88
+  type: DOI
+date:
+- type: issued
+  at: '2026'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Cleri, Angela
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-2263-1466"
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: National Institute of Standards and Technology (U.S.)
+    - content: Office of Advanced Manufacturing.
+abstract:
+- language: en
+  script: Latn
+  content: This report discusses strengths and weaknesses of using current large language
+    model (LLM) tools for public comment processing. It draws on lessons learned from
+    applying an LLM tool to support the analysis of responses to the public Request
+    for Information for the 2026-2030 National Strategic Plan for Advanced Manufacturing.
+    In addition, this report details the process of collecting stakeholder input as
+    well as the LLM-enabled procedures for formatting and analyzing the qualitative
+    data, including user prompts. The intent is to document the methods used in this
+    analysis both for public transparency and as a methodological resource for future
+    public input analysis.
+series:
+- title:
+  - content: NIST advanced manufacturing series
+  number: 100-88
+- title:
+  - content: NIST advanced manufacturing series
+  number: 100-88
+place:
+- city: Gaithersburg
+  region:
+  - iso: MD
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: nist

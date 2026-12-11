@@ -1,0 +1,78 @@
+---
+id: NISTTN2388
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: BACnet device emulator users’ guide
+  type: main
+source:
+- type: doi
+  content: https://doi.org/10.6028/NIST.TN.2388
+docidentifier:
+- content: NIST TN 2388
+  type: NIST
+  primary: true
+- content: NIST.TN.2388
+  type: DOI
+date:
+- type: issued
+  at: '2026'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Galler, Michael
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0003-2303-8274"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Pertzborn, Amanda
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-1473-7500"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Delgoshaei, Parastoo
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0003-1182-4905"
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: National Institute of Standards and Technology (U.S.)
+    - content: Engineering Laboratory.
+abstract:
+- language: en
+  script: Latn
+  content: The BACnet Device Emulator (BDE) is a tool built to help accelerate the
+    development of Digital Twins in the built environment. By creating emulated BACnet
+    subnets and controllers it enables testing and development to occur in a realistic
+    manner.
+series:
+- title:
+  - content: NIST technical note
+  number: '2388'
+place:
+- city: Gaithersburg
+  region:
+  - iso: MD
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: nist

@@ -1,0 +1,84 @@
+---
+id: NISTSP1352
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Assessing security requirements for CUI
+  type: title-main
+- language: en
+  script: Latn
+  content: NIST SP 800-171Ar3 small business primer
+  type: title-part
+- language: en
+  script: Latn
+  content: Assessing security requirements for CUI - NIST SP 800-171Ar3 small business
+    primer
+  type: main
+source:
+- type: doi
+  content: https://doi.org/10.6028/NIST.SP.1352
+docidentifier:
+- content: NIST SP 1352
+  type: NIST
+  primary: true
+- content: NIST.SP.1352
+  type: DOI
+date:
+- type: issued
+  at: '2026'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Eliot, Daniel
+    identifier:
+    - type: uri
+      content: "(orcid)0009-0006-3078-555X"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Pillitteri, Victoria
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-7446-7506"
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: National Institute of Standards and Technology (U.S.)
+    - content: First NIST author's lab name.
+abstract:
+- language: en
+  script: Latn
+  content: Small businesses juggle many competing priorities with their limited resources
+    (time, budget, IT staff, etc.). A CUI security assessment can be unfamiliar and
+    intimidating to those new and experienced with CUI security requirements. This
+    guide provides small business owners and operators with a high-level overview
+    of NIST Special Publication (SP) 800-171Ar3 (Revision 3), Assessing Security Requirements
+    for Controlled Unclassified Information. The goal of the primer is to help the
+    small business community understand foundational SP 800-171 assessment concepts
+    and basic strategies for planning for an assessment.
+series:
+- title:
+  - content: NIST special publication
+  number: '1352'
+- title:
+  - content: NIST special publication
+  number: '1352'
+place:
+- city: Gaithersburg
+  region:
+  - iso: MD
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: nist

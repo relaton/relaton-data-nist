@@ -1,0 +1,87 @@
+---
+id: NISTSP800172Ar3
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Assessing enhanced security requirements for controlled unclassified information
+  type: main
+source:
+- type: doi
+  content: https://doi.org/10.6028/NIST.SP.800-172Ar3
+docidentifier:
+- content: NIST SP 800-172Ar3
+  type: NIST
+  primary: true
+- content: NIST.SP.800-172Ar3
+  type: DOI
+date:
+- type: issued
+  at: '2026'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Pillitteri, Victoria
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-7446-7506"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Ross, Ron
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-1099-9757"
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: National Institute of Standards and Technology (U.S.)
+    - content: Information Technology Laboratory.
+abstract:
+- language: en
+  script: Latn
+  content: The protection of controlled unclassified information (CUI) resident in
+    nonfederal systems and organizations is of paramount importance to federal agencies
+    and can directly impact the ability of the Federal Government to successfully
+    conduct its essential missions and functions. This publication provides federal
+    agencies with assessment procedures for the enhanced security requirements in
+    NIST SP 800-172. The assessment procedures are flexible and can be tailored to
+    the needs of federal agencies and assessors. Security requirement assessments
+    can be conducted as (1) self-assessments; (2) independent, third-party assessments;
+    or (3) government-sponsored assessments. The assessments can be conducted with
+    varying degrees of rigor based on federal agency-defined depth and coverage attributes.
+    The findings and evidence produced during the assessments can be used to facilitate
+    risk-based decisions by organizations related to the security requirements
+relation:
+- type: updates
+  bibitem:
+    formattedref:
+      content: NIST 800-172A
+    docidentifier:
+    - content: NIST 800-172A
+      type: NIST
+series:
+- title:
+  - content: NIST special publication
+  number: 800-172Ar3
+- title:
+  - content: NIST special publication
+  number: 800-172Ar3
+place:
+- city: Gaithersburg
+  region:
+  - iso: MD
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: nist

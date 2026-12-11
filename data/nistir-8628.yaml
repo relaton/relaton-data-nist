@@ -1,0 +1,102 @@
+---
+id: NISTIR8628
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Project FAP45
+  type: title-main
+- language: en
+  script: Latn
+  content: examining the impact of fingerprint image stitching errors on matching
+    search performance
+  type: title-part
+- language: en
+  script: Latn
+  content: Project FAP45 - examining the impact of fingerprint image stitching errors
+    on matching search performance
+  type: main
+source:
+- type: doi
+  content: https://doi.org/10.6028/NIST.IR.8628
+docidentifier:
+- content: NIST IR 8628
+  type: NIST
+  primary: true
+- content: NIST.IR.8628
+  type: DOI
+date:
+- type: issued
+  at: '2026'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Orandi, Shahram
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-5390-6119"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Ko, Kenneth
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-6409-1592"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Grantham, John
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0003-2219-0944"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Watson, Craig
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0001-6045-5806"
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: National Institute of Standards and Technology (U.S.)
+    - content: Information Technology Laboratory.
+abstract:
+- language: en
+  script: Latn
+  content: This study examines quality related issues for slap-fingerprint submissions
+    created as a composite of images in an operational setting that resulted in diminished
+    matching ability and determined that the predominant root cause of most failures
+    was improper positioning of the individual composite images prior to stitching
+    beyond the inherent quality of the fingerprints.
+series:
+- title:
+  - content: NISTIR
+  number: '8628'
+- title:
+  - content: NISTIR
+  number: '8628'
+place:
+- city: Gaithersburg
+  region:
+  - iso: MD
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: nist

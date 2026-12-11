@@ -1,0 +1,86 @@
+---
+id: NISTIR8615
+schema_version: v1.5.6
+type: standard
+title:
+- language: en
+  script: Latn
+  content: Workshop on rolling next-generation secure hardware into standards
+  type: main
+source:
+- type: doi
+  content: https://doi.org/10.6028/NIST.IR.8615
+docidentifier:
+- content: NIST IR 8615
+  type: NIST
+  primary: true
+- content: NIST.IR.8615
+  type: DOI
+date:
+- type: issued
+  at: '2026'
+contributor:
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Rekhi, Sanjay
+    identifier:
+    - type: uri
+      content: "(orcid)0009-0008-8711-4030"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Goren, Nedim
+    identifier:
+    - type: uri
+      content: "(orcid)0009-0009-3578-2958"
+- role:
+  - type: author
+  person:
+    name:
+      completename:
+        language: en
+        content: Guo, Yang
+    identifier:
+    - type: uri
+      content: "(orcid)0000-0002-3245-3069"
+- role:
+  - type: publisher
+  organization:
+    name:
+    - content: National Institute of Standards and Technology (U.S.)
+    - content: Information Technology Laboratory.
+abstract:
+- language: en
+  script: Latn
+  content: The Sustainable Hardware Security (SUSHI@NIST) Workshop on January 26,
+    2026, convened stakeholders from industry, academia, and government to identify
+    priorities and develop actionable recommendations for advancing hardware security
+    across the semiconductor ecosystem. This report summarizes the workshop’s outcomes,
+    including a call to develop unified, interoperable, and evidence-based trust models,
+    vocabularies, and guidance on governing hardware security. Public-private partnerships,
+    pilot programs, and aligning incentives through appropriate procurement requirements
+    can reduce economic barriers and demonstrate secure, provenance-enabled semiconductor
+    ecosystems.
+series:
+- title:
+  - content: NISTIR
+  number: '8615'
+- title:
+  - content: NISTIR
+  number: '8615'
+place:
+- city: Gaithersburg
+  region:
+  - iso: MD
+ext:
+  schema_version: v1.1.2
+  doctype:
+    content: standard
+  flavor: nist

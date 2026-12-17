@@ -718,29 +718,11 @@
     series: EAB
   :file: data/nist-eab-1.yaml
 - :id:
-    _type: pubid:nist:handbook
-    number: '1'
-    edition:
-      type: e
-      id: '2019'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-1e2019.yaml
-- :id:
     _type: pubid:nist:nsrds
     number: '1'
     publisher: NBS
     series: NSRDS
   :file: data/nbs-nsrds-1.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '1'
-    edition:
-      type: e
-      id: '1991'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-1e1991.yaml
 - :id:
     _type: pubid:nist:identifier
     number: '1'
@@ -1261,15 +1243,6 @@
     publisher: NBS
     series: CIS
   :file: data/nbs-cis-10.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '10'
-    edition:
-      type: e
-      id: '2020'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-10e2020.yaml
 - :id:
     _type: pubid:nist:handbook
     number: '10'
@@ -4838,6 +4811,15 @@
     _type: pubid:nist:handbook
     number: 105-1
     edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-105-1e2019.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 105-1
+    edition:
       type: r
       id: '1990'
     publisher: NIST
@@ -4849,6 +4831,33 @@
     publisher: NBS
     series: HB
   :file: data/nbs-hb-105-2.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 105-2
+    edition:
+      type: e
+      id: '2021'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-105-2e2021.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 105-2
+    edition:
+      type: e
+      id: '1996'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-105-2e1996.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 105-3
+    edition:
+      type: e
+      id: '2010'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-105-3e2010.yaml
 - :id:
     _type: pubid:nist:handbook
     number: 105-3
@@ -4864,6 +4873,24 @@
     publisher: NBS
     series: HB
   :file: data/nbs-hb-105-3r1979.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 105-3
+    edition:
+      type: e
+      id: '1997'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-105-3e1997.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 105-4
+    edition:
+      type: e
+      id: '2016'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-105-4e2016.yaml
 - :id:
     _type: pubid:nist:handbook
     number: 105-4
@@ -4900,6 +4927,15 @@
     publisher: NIST
     series: HB
   :file: data/nist-hb-105-7.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 105-8
+    edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-105-8e2019.yaml
 - :id:
     _type: pubid:nist:handbook
     number: 105-8
@@ -16036,10 +16072,30 @@
 - :id:
     _type: pubid:nist:handbook
     number: '146'
+    edition:
+      type: e
+      id: '1991'
+    publisher: NIST
+    series: HB
+    volume: '1'
+  :file: data/nist-hb-146v1e1991.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: '146'
     publisher: NIST
     series: HB
     volume: '1'
   :file: data/nist-hb-146v1.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: '146'
+    edition:
+      type: e
+      id: '1991'
+    publisher: NIST
+    series: HB
+    volume: '2'
+  :file: data/nist-hb-146v2e1991.yaml
 - :id:
     _type: pubid:nist:handbook
     number: '146'
@@ -16517,15 +16573,6 @@
     series: GCR
   :file: data/nist-gcr-15e1000.yaml
 - :id:
-    _type: pubid:nist:handbook
-    number: '15'
-    edition:
-      type: e
-      id: '2020'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-15e2020.yaml
-- :id:
     _type: pubid:nist:letter-circular
     number: '15'
     publisher: NBS
@@ -16948,9 +16995,27 @@
 - :id:
     _type: pubid:nist:handbook
     number: 150-1
+    edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-1e2019.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-1
     publisher: NIST
     series: HB
   :file: data/nist-hb-150-1.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-10
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-10e2020.yaml
 - :id:
     _type: pubid:nist:handbook
     number: 150-10
@@ -16978,6 +17043,15 @@
 - :id:
     _type: pubid:nist:handbook
     number: 150-15
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-15e2020.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-15
     publisher: NIST
     series: HB
   :file: data/nist-hb-150-15.yaml
@@ -16990,9 +17064,72 @@
 - :id:
     _type: pubid:nist:handbook
     number: 150-17
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-17e2020.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-17
+    edition:
+      type: e
+      id: '2013'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-17e2013.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-17
+    edition:
+      type: e
+      id: '2022'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-17e2022.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-17
+    edition:
+      type: e
+      id: '2008'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-17e2008.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-17
+    edition:
+      type: e
+      id: '2021'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-17e2021.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-17
     publisher: NIST
     series: HB
   :file: data/nist-hb-150-17.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-18
+    edition:
+      type: e
+      id: '2024'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-18e2024.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-18
+    edition:
+      type: e
+      id: '2006'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-18e2006.yaml
 - :id:
     _type: pubid:nist:handbook
     number: 150-18
@@ -17005,6 +17142,24 @@
     publisher: NIST
     series: HB
   :file: data/nist-hb-150-19.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-2
+    edition:
+      type: e
+      id: '2024'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-2e2024.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-2
+    edition:
+      type: e
+      id: '2016'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-2e2016.yaml
 - :id:
     _type: pubid:nist:handbook
     number: 150-2
@@ -17063,10 +17218,28 @@
   :file: data/nist-hb-150-2h.yaml
 - :id:
     _type: pubid:nist:handbook
+    number: 150-2
+    edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-2e2019.yaml
+- :id:
+    _type: pubid:nist:handbook
     number: 150-20
     publisher: NIST
     series: HB
   :file: data/nist-hb-150-20.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-20
+    edition:
+      type: e
+      id: '2005'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-20e2005.yaml
 - :id:
     _type: pubid:nist:handbook
     number: 150-21
@@ -17075,10 +17248,118 @@
   :file: data/nist-hb-150-21.yaml
 - :id:
     _type: pubid:nist:handbook
+    number: 150-22
+    edition:
+      type: e
+      id: '2008'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-22e2008.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-22
+    edition:
+      type: e
+      id: '2017'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-22e2017.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-22
+    edition:
+      type: e
+      id: '2021'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-22e2021.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-22
+    edition:
+      type: e
+      id: '2005'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-22e2005.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-23
+    edition:
+      type: e
+      id: '2010'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-23e2010.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-23
+    edition:
+      type: e
+      id: '2022'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-23e2022.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-24
+    edition:
+      type: e
+      id: '2021'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-24e2021.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-24
+    edition:
+      type: e
+      id: '2010'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-24e2010.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-3
+    edition:
+      type: e
+      id: '2025'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-3e2025.yaml
+- :id:
+    _type: pubid:nist:handbook
     number: 150-3
     publisher: NIST
     series: HB
   :file: data/nist-hb-150-3.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-31
+    edition:
+      type: e
+      id: '2017'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-31e2017.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-31
+    edition:
+      type: e
+      id: '2021'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-31e2021.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-4
+    edition:
+      type: e
+      id: '2019'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-4e2019.yaml
 - :id:
     _type: pubid:nist:handbook
     number: 150-4
@@ -17094,9 +17375,27 @@
 - :id:
     _type: pubid:nist:handbook
     number: 150-5
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-5e2020.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-5
     publisher: NIST
     series: HB
   :file: data/nist-hb-150-5.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-6
+    edition:
+      type: e
+      id: '2020'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-6e2020.yaml
 - :id:
     _type: pubid:nist:handbook
     number: 150-6
@@ -17109,6 +17408,15 @@
     publisher: NIST
     series: HB
   :file: data/nist-hb-150-7.yaml
+- :id:
+    _type: pubid:nist:handbook
+    number: 150-8
+    edition:
+      type: e
+      id: '2018'
+    publisher: NIST
+    series: HB
+  :file: data/nist-hb-150-8e2018.yaml
 - :id:
     _type: pubid:nist:handbook
     number: 150-8
@@ -20249,15 +20557,6 @@
     series: MONO
   :file: data/nbs-mono-17.yaml
 - :id:
-    _type: pubid:nist:handbook
-    number: '17'
-    edition:
-      type: e
-      id: '2020'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-17e2020.yaml
-- :id:
     _type: pubid:nist:letter-circular
     number: '17'
     publisher: NBS
@@ -20269,15 +20568,6 @@
     publisher: NBS
     series: HB
   :file: data/nbs-hb-17.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '17'
-    edition:
-      type: e
-      id: '2013'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-17e2013.yaml
 - :id:
     _type: pubid:nist:identifier
     number: '17'
@@ -20296,15 +20586,6 @@
     publisher: NBS
     series: TIBM
   :file: data/nbs-tibm-17.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '17'
-    edition:
-      type: e
-      id: '2022'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-17e2022.yaml
 - :id:
     _type: pubid:nist:identifier
     number: '17'
@@ -20325,15 +20606,6 @@
     publisher: NBS
     series: MP
   :file: data/nbs-mp-17.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '17'
-    edition:
-      type: e
-      id: '2008'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-17e2008.yaml
 - :id:
     _type: pubid:nist:identifier
     number: '17'
@@ -20364,15 +20636,6 @@
     publisher: NBS
     series: CSM
   :file: data/nbs-csm-17.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '17'
-    edition:
-      type: e
-      id: '2021'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-17e2021.yaml
 - :id:
     _type: pubid:nist:circular
     number: '17'
@@ -21588,15 +21851,6 @@
     series: MONO
   :file: data/nbs-mono-18.yaml
 - :id:
-    _type: pubid:nist:handbook
-    number: '18'
-    edition:
-      type: e
-      id: '2024'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-18e2024.yaml
-- :id:
     _type: pubid:nist:letter-circular
     number: '18'
     publisher: NBS
@@ -21677,15 +21931,6 @@
     publisher: NBS
     series: CSM
   :file: data/nbs-csm-18.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '18'
-    edition:
-      type: e
-      id: '2006'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-18e2006.yaml
 - :id:
     _type: pubid:nist:circular
     number: '18'
@@ -25498,15 +25743,6 @@
     series: BSS
   :file: data/nbs-bss-2.yaml
 - :id:
-    _type: pubid:nist:handbook
-    number: '2'
-    edition:
-      type: e
-      id: '2024'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-2e2024.yaml
-- :id:
     _type: pubid:nist:identifier
     number: '2'
     publisher: NBS
@@ -25575,15 +25811,6 @@
     publisher: NBS
     series: CIRC
   :file: data/nbs-circ-2.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '2'
-    edition:
-      type: e
-      id: '2016'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-2e2016.yaml
 - :id:
     _type: pubid:nist:identifier
     number: '2'
@@ -25656,47 +25883,11 @@
     series: CIRC
   :file: data/nbs-circ-2e3.yaml
 - :id:
-    _type: pubid:nist:handbook
-    number: '2'
-    edition:
-      type: e
-      id: '2021'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-2e2021.yaml
-- :id:
     _type: pubid:nist:identifier
     number: '2'
     publisher: NIST
     series: TTB
   :file: data/nist-ttb-2.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '2'
-    edition:
-      type: e
-      id: '1996'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-2e1996.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '2'
-    edition:
-      type: e
-      id: '1991'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-2e1991.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '2'
-    edition:
-      type: e
-      id: '2019'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-2e2019.yaml
 - :id:
     _type: pubid:nist:letter-circular
     number: '2'
@@ -25851,15 +26042,6 @@
     publisher: NBS
     series: CSM
   :file: data/nbs-csm-20.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '20'
-    edition:
-      type: e
-      id: '2005'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-20e2005.yaml
 - :id:
     _type: pubid:nist:circular
     number: '20'
@@ -28657,15 +28839,6 @@
 - :id:
     _type: pubid:nist:handbook
     number: '22'
-    edition:
-      type: e
-      id: '2008'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-22e2008.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '22'
     publisher: NBS
     series: HB
   :file: data/nbs-hb-22.yaml
@@ -28675,15 +28848,6 @@
     publisher: NBS
     series: BSS
   :file: data/nbs-bss-22.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '22'
-    edition:
-      type: e
-      id: '2017'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-22e2017.yaml
 - :id:
     _type: pubid:nist:identifier
     number: '22'
@@ -28702,15 +28866,6 @@
     publisher: NBS
     series: MP
   :file: data/nbs-mp-22.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '22'
-    edition:
-      type: e
-      id: '2021'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-22e2021.yaml
 - :id:
     _type: pubid:nist:technical-note
     number: '22'
@@ -28741,15 +28896,6 @@
     publisher: NBS
     series: CSM
   :file: data/nbs-csm-22.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '22'
-    edition:
-      type: e
-      id: '2005'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-22e2005.yaml
 - :id:
     _type: pubid:nist:circular
     number: '22'
@@ -30024,15 +30170,6 @@
     series: TIBM
   :file: data/nbs-tibm-23.yaml
 - :id:
-    _type: pubid:nist:handbook
-    number: '23'
-    edition:
-      type: e
-      id: '2010'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-23e2010.yaml
-- :id:
     _type: pubid:nist:identifier
     number: '23'
     publisher: NBS
@@ -30080,15 +30217,6 @@
     publisher: NBS
     series: NSRDS
   :file: data/nbs-nsrds-23.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '23'
-    edition:
-      type: e
-      id: '2022'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-23e2022.yaml
 - :id:
     _type: pubid:nist:commercial-standards-monthly
     number: '23'
@@ -31342,29 +31470,11 @@
     series: FIPS
   :file: data/nbs-fips-24.yaml
 - :id:
-    _type: pubid:nist:handbook
-    number: '24'
-    edition:
-      type: e
-      id: '2021'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-24e2021.yaml
-- :id:
     _type: pubid:nist:identifier
     number: '24'
     publisher: NBS
     series: TIBM
   :file: data/nbs-tibm-24.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '24'
-    edition:
-      type: e
-      id: '2010'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-24e2010.yaml
 - :id:
     _type: pubid:nist:identifier
     number: '24'
@@ -37915,15 +38025,6 @@
     volume: '2'
   :file: data/nbs-mono-3v2.yaml
 - :id:
-    _type: pubid:nist:handbook
-    number: '3'
-    edition:
-      type: e
-      id: '2010'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-3e2010.yaml
-- :id:
     _type: pubid:nist:ncstar
     number: '3'
     publisher: NIST
@@ -37995,15 +38096,6 @@
     publisher: NBS
     series: LCIRC
   :file: data/nbs-lc-3.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '3'
-    edition:
-      type: e
-      id: '2025'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-3e2025.yaml
 - :id:
     _type: pubid:nist:nsrds
     number: '3'
@@ -38111,15 +38203,6 @@
     publisher: NBS
     series: HB
   :file: data/nbs-hb-3.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '3'
-    edition:
-      type: e
-      id: '1997'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-3e1997.yaml
 - :id:
     _type: pubid:nist:circular
     number: '3'
@@ -39090,15 +39173,6 @@
     series: BSS
   :file: data/nbs-bss-31.yaml
 - :id:
-    _type: pubid:nist:handbook
-    number: '31'
-    edition:
-      type: e
-      id: '2017'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-31e2017.yaml
-- :id:
     _type: pubid:nist:federal-information-processing-standards
     number: '31'
     publisher: NBS
@@ -39152,15 +39226,6 @@
     publisher: NBS
     series: NSRDS
   :file: data/nbs-nsrds-31.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '31'
-    edition:
-      type: e
-      id: '2021'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-31e2021.yaml
 - :id:
     _type: pubid:nist:commercial-standards-monthly
     number: '31'
@@ -44172,15 +44237,6 @@
     series: IP
   :file: data/nbs-ip-4.yaml
 - :id:
-    _type: pubid:nist:handbook
-    number: '4'
-    edition:
-      type: e
-      id: '2016'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-4e2016.yaml
-- :id:
     _type: pubid:nist:identifier
     number: '4'
     publisher: NIST
@@ -44210,15 +44266,6 @@
     publisher: NBS
     series: CSM
   :file: data/nbs-csm-4.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '4'
-    edition:
-      type: e
-      id: '2019'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-4e2019.yaml
 - :id:
     _type: pubid:nist:handbook
     number: '4'
@@ -54635,15 +54682,6 @@
     publisher: NBS
     series: MONO
   :file: data/nbs-mono-5.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '5'
-    edition:
-      type: e
-      id: '2020'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-5e2020.yaml
 - :id:
     _type: pubid:nist:identifier
     number: '5'
@@ -67185,15 +67223,6 @@
     publisher: NBS
     series: MONO
   :file: data/nbs-mono-6.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '6'
-    edition:
-      type: e
-      id: '2020'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-6e2020.yaml
 - :id:
     _type: pubid:nist:letter-circular
     number: '6'
@@ -96825,15 +96854,6 @@
     series: MP
   :file: data/nbs-mp-8.yaml
 - :id:
-    _type: pubid:nist:handbook
-    number: '8'
-    edition:
-      type: e
-      id: '2018'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-8e2018.yaml
-- :id:
     _type: pubid:nist:identifier
     number: '8'
     publisher: NBS
@@ -96865,15 +96885,6 @@
     publisher: NBS
     series: IP
   :file: data/nbs-ip-8.yaml
-- :id:
-    _type: pubid:nist:handbook
-    number: '8'
-    edition:
-      type: e
-      id: '2019'
-    publisher: NIST
-    series: HB
-  :file: data/nist-hb-8e2019.yaml
 - :id:
     _type: pubid:nist:letter-circular
     number: '8'

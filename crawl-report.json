@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "records_seen": 1,
+    "records_enumerated": 1,
+    "records_skipped": 0,
+    "records_fetched": 0,
+    "records_unchanged": 0,
+    "records_written": 0,
+    "records_failed": 0,
+    "records_unindexed": 0,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 1,
+    "files_written": 257
+  },
+  "timings": {},
+  "upstream_errors": {},
+  "lists": {
+    "failed": [],
+    "unindexed": [],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [],
+  "started_at": "2026-12-25T19:34:27+00:00",
+  "finished_at": "2026-12-25T19:46:36+00:00",
+  "duration_seconds": 728.755,
+  "version": 1,
+  "dataset": "nist",
+  "repository": "relaton/relaton-data-nist",
+  "run_id": "51837101929",
+  "source_revision": "412bbc4913bfb01520c450e8a1129fb76cfdd6bd",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": true,
+    "workers": 4,
+    "delay": 0.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": []
+  },
+  "http": {
+    "requests": 0,
+    "retries": 0,
+    "throttled": 0
+  },
+  "pacing": {
+    "gap": 0.5,
+    "requests": 0,
+    "slept": 0.0,
+    "throttle_rounds": 0,
+    "throttled": 0,
+    "gave_up": false
+  }
+}

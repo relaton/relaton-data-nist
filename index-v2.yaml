@@ -2735,6 +2735,15 @@
     series: BRPD-CRPL-D
   :file: data/nbs-brpd-crpl-d-101.yaml
 - :id:
+    _type: pubid:nist:circular
+    number: '101'
+    edition:
+      type: e
+      id: '2'
+    publisher: NBS
+    series: CIRC
+  :file: data/nbs-circ-101e2.yaml
+- :id:
     _type: pubid:nist:technical-note
     number: 101-1
     publisher: NBS
@@ -15719,6 +15728,12 @@
     series: LCIRC
   :file: data/nbs-lc-144r1927.yaml
 - :id:
+    _type: pubid:nist:identifier
+    number: '144'
+    publisher: NBS
+    series: BMS
+  :file: data/nbs-bms-144.yaml
+- :id:
     _type: pubid:nist:commercial-standard
     number: 144-47
     publisher: NBS
@@ -18574,6 +18589,12 @@
     series: CRPL-F-B
   :file: data/nbs-crpl-f-b-154.yaml
 - :id:
+    _type: pubid:nist:circular
+    number: '154'
+    publisher: NBS
+    series: CIRC
+  :file: data/nbs-circ-154.yaml
+- :id:
     _type: pubid:nist:report
     number: '1540'
     publisher: NBS
@@ -20672,6 +20693,12 @@
       type: pd
     series: CSWP
   :file: data/nist-cswp-17-ipd.yaml
+- :id:
+    _type: pubid:nist:identifier
+    number: '17'
+    publisher: NBS
+    series: BMS
+  :file: data/nbs-bms-17.yaml
 - :id:
     _type: pubid:nist:grant-contractor-report
     number: 17-012
@@ -24242,6 +24269,12 @@
       type: pd
     series: CSWP
   :file: data/nist-cswp-19-ipd.yaml
+- :id:
+    _type: pubid:nist:circular
+    number: '19'
+    publisher: NBS
+    series: CIRC
+  :file: data/nbs-circ-19.yaml
 - :id:
     _type: pubid:nist:grant-contractor-report
     number: 19-020
@@ -28183,6 +28216,12 @@
   :file: data/nbs-rpt-2135.yaml
 - :id:
     _type: pubid:nist:technical-note
+    number: '2135'
+    publisher: NIST
+    series: TN
+  :file: data/nist-tn-2135sup.yaml
+- :id:
+    _type: pubid:nist:technical-note
     number: 2136-1
     publisher: NIST
     series: TN
@@ -29695,6 +29734,12 @@
     publisher: NIST
     series: TN
   :file: data/nist-tn-2252.yaml
+- :id:
+    _type: pubid:nist:technical-note
+    number: '2252'
+    publisher: NIST
+    series: TN
+  :file: data/nist-tn-2252sup.yaml
 - :id:
     _type: pubid:nist:technical-note
     number: '2253'
@@ -31545,6 +31590,33 @@
     series: CIRC
   :file: data/nbs-circ-24e2.yaml
 - :id:
+    _type: pubid:nist:circular
+    number: '24'
+    edition:
+      type: e
+      id: '4'
+    publisher: NBS
+    series: CIRC
+  :file: data/nbs-circ-24e4.yaml
+- :id:
+    _type: pubid:nist:circular
+    number: '24'
+    edition:
+      type: e
+      id: '6'
+    publisher: NBS
+    series: CIRC
+  :file: data/nbs-circ-24e6.yaml
+- :id:
+    _type: pubid:nist:circular
+    number: '24'
+    edition:
+      type: e
+      id: '7'
+    publisher: NBS
+    series: CIRC
+  :file: data/nbs-circ-24e7.yaml
+- :id:
     _type: pubid:nist:grant-contractor-report
     number: 24-050
     publisher: NIST
@@ -32291,6 +32363,12 @@
     publisher: NBS
     series: CSM
   :file: data/nbs-csm-25.yaml
+- :id:
+    _type: pubid:nist:circular
+    number: '25'
+    publisher: NBS
+    series: CIRC
+  :file: data/nbs-circ-25.yaml
 - :id:
     _type: pubid:nist:grant-contractor-report
     number: 25-059
@@ -39755,6 +39833,12 @@
     series: CSWP
   :file: data/nist-cswp-32-ipd.yaml
 - :id:
+    _type: pubid:nist:letter-circular
+    number: '32'
+    publisher: NBS
+    series: LCIRC
+  :file: data/nbs-lc-32sup.yaml
+- :id:
     _type: pubid:nist:monograph
     number: 32-1
     publisher: NBS
@@ -42979,6 +43063,12 @@
     series: CSWP
   :file: data/nist-cswp-38-ipd.yaml
 - :id:
+    _type: pubid:nist:circular
+    number: '38'
+    publisher: NBS
+    series: CIRC
+  :file: data/nbs-circ-38.yaml
+- :id:
     _type: pubid:nist:commercial-standard
     number: 38-32
     publisher: NBS
@@ -45738,6 +45828,12 @@
     series: CIRC
   :file: data/nbs-circ-410sup.yaml
 - :id:
+    _type: pubid:nist:circular
+    number: '410'
+    publisher: NBS
+    series: CIRC
+  :file: data/nbs-circ-410.yaml
+- :id:
     _type: pubid:nist:letter-circular
     number: '411'
     publisher: NBS
@@ -46666,6 +46762,12 @@
     publisher: NBS
     series: HB
   :file: data/nbs-hb-43.yaml
+- :id:
+    _type: pubid:nist:nsrds
+    number: '43'
+    publisher: NBS
+    series: NSRDS
+  :file: data/nbs-nsrds-43.yaml
 - :id:
     _type: pubid:nist:commercial-standard
     number: 43-32
@@ -48205,6 +48307,12 @@
     publisher: NBS
     series: CIRC
   :file: data/nbs-circ-440sup.yaml
+- :id:
+    _type: pubid:nist:circular
+    number: '440'
+    publisher: NBS
+    series: CIRC
+  :file: data/nbs-circ-440.yaml
 - :id:
     _type: pubid:nist:report
     number: '4400'
@@ -51327,6 +51435,12 @@
     publisher: NBS
     series: HB
   :file: data/nbs-hb-47.yaml
+- :id:
+    _type: pubid:nist:circular
+    number: '47'
+    publisher: NBS
+    series: CIRC
+  :file: data/nbs-circ-47.yaml
 - :id:
     _type: pubid:nist:commercial-standard
     number: 47-34
@@ -65535,6 +65649,12 @@
     series: TN
   :file: data/nbs-tn-583.yaml
 - :id:
+    _type: pubid:nist:circular
+    number: '583'
+    publisher: NBS
+    series: CIRC
+  :file: data/nbs-circ-583.yaml
+- :id:
     _type: pubid:nist:report
     number: '5832'
     publisher: NBS
@@ -66074,6 +66194,12 @@
     publisher: NIST
     series: IR
   :file: data/nistir-5893.yaml
+- :id:
+    _type: pubid:nist:report
+    number: '5893'
+    publisher: NBS
+    series: RPT
+  :file: data/nbs-rpt-5893sup.yaml
 - :id:
     _type: pubid:nist:interagency-report
     number: '5894'
@@ -69391,6 +69517,12 @@
     series: IR
   :file: data/nistir-6190.yaml
 - :id:
+    _type: pubid:nist:report
+    number: '6190'
+    publisher: NBS
+    series: RPT
+  :file: data/nbs-rpt-6190.yaml
+- :id:
     _type: pubid:nist:interagency-report
     number: '6191'
     publisher: NIST
@@ -70474,6 +70606,12 @@
     series: FIPS
   :file: data/nbs-fips-63-1sup.yaml
 - :id:
+    _type: pubid:nist:federal-information-processing-standards
+    number: 63-1
+    publisher: NBS
+    series: FIPS
+  :file: data/nbs-fips-63-1.yaml
+- :id:
     _type: pubid:nist:commercial-standard
     number: 63-38
     publisher: NBS
@@ -70833,6 +70971,12 @@
     publisher: NIST
     series: IR
   :file: data/nistir-6337.yaml
+- :id:
+    _type: pubid:nist:report
+    number: '6337'
+    publisher: NBS
+    series: RPT
+  :file: data/nbs-rpt-6337.yaml
 - :id:
     _type: pubid:nist:interagency-report
     number: '6338'
@@ -78906,6 +79050,12 @@
   :file: data/nistir-7118sup.yaml
 - :id:
     _type: pubid:nist:interagency-report
+    number: '7118'
+    publisher: NIST
+    series: IR
+  :file: data/nistir-7118.yaml
+- :id:
+    _type: pubid:nist:interagency-report
     number: '7119'
     publisher: NIST
     series: IR
@@ -79405,6 +79555,12 @@
     publisher: NBS
     series: RPT
   :file: data/nbs-rpt-7182sup.yaml
+- :id:
+    _type: pubid:nist:report
+    number: '7182'
+    publisher: NBS
+    series: RPT
+  :file: data/nbs-rpt-7182.yaml
 - :id:
     _type: pubid:nist:interagency-report
     number: '7183'
@@ -108248,6 +108404,12 @@
     series: RPT
   :file: data/nbs-rpt-8169sup.yaml
 - :id:
+    _type: pubid:nist:report
+    number: '8169'
+    publisher: NBS
+    series: RPT
+  :file: data/nbs-rpt-8169.yaml
+- :id:
     _type: pubid:nist:special-publication
     number: '817'
     publisher: NIST
@@ -113807,6 +113969,12 @@
     publisher: NBS
     series: IR
   :file: data/nbs-ir-84-2840sup.yaml
+- :id:
+    _type: pubid:nist:interagency-report
+    number: 84-2840
+    publisher: NBS
+    series: IR
+  :file: data/nbs-ir-84-2840.yaml
 - :id:
     _type: pubid:nist:interagency-report
     number: 84-2841
@@ -119839,6 +120007,12 @@
     publisher: NBS
     series: RPT
   :file: data/nbs-rpt-8619.yaml
+- :id:
+    _type: pubid:nist:report
+    number: '8619'
+    publisher: NBS
+    series: RPT
+  :file: data/nbs-rpt-8619sup.yaml
 - :id:
     _type: pubid:nist:special-publication
     number: '862'
@@ -126801,6 +126975,12 @@
   :file: data/nbs-rpt-9046sup.yaml
 - :id:
     _type: pubid:nist:report
+    number: '9046'
+    publisher: NBS
+    series: RPT
+  :file: data/nbs-rpt-9046.yaml
+- :id:
+    _type: pubid:nist:report
     number: '9049'
     publisher: NBS
     series: RPT
@@ -127939,6 +128119,12 @@
     publisher: NBS
     series: RPT
   :file: data/nbs-rpt-9350.yaml
+- :id:
+    _type: pubid:nist:report
+    number: '9350'
+    publisher: NBS
+    series: RPT
+  :file: data/nbs-rpt-9350sup.yaml
 - :id:
     _type: pubid:nist:report
     number: '9351'

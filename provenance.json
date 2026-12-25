@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-nist",
   "workflow": "Crawler",
-  "run_id": "51655517369",
+  "run_id": "51837101929",
   "run_attempt": "1",
-  "source_revision": "2609c19b4c277eb0bc7978614ee09531eadf371d",
-  "crawler": "bundle exec ruby crawler.rb",
-  "crawled_at": "2026-12-24T19:54:00Z"
+  "source_revision": "412bbc4913bfb01520c450e8a1129fb76cfdd6bd",
+  "crawler": "bundle exec relaton-fetch nist",
+  "crawled_at": "2026-12-25T19:46:37Z"
 }
